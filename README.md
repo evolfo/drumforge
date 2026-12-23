@@ -8,6 +8,7 @@ A free, browser-based interactive drum exercise website with synchronized scroll
 
 ## Exercises
 
+- **Jazz Swing Independence** — maintain a swung ride and hi-hat ostinato while moving the snare through each triplet subdivision.
 - **Double Bass Pyramid** — climb 1 to 8 kicks per beat and back down again, alternating right and left foot.
 - **Double Bass Rudiments** — apply classic stickings (singles, doubles, paradiddles, inverted paradiddles) to the feet, with an optional money-beat layer on top.
 

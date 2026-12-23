@@ -1,10 +1,12 @@
 import type { ExerciseDefinition, ExerciseTopic } from './types';
 import { accentGroupings } from './accent-groupings';
+import { jazzSwingIndependence } from './jazz-swing-independence';
 import { doubleBassPyramid } from './double-bass-pyramid';
 import { doubleBassRudiments } from './double-bass-rudiments';
 
 export const exercises: ExerciseDefinition[] = [
   accentGroupings,
+  jazzSwingIndependence,
   doubleBassPyramid,
   doubleBassRudiments,
 ];

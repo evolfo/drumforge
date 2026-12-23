@@ -11,6 +11,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://drumforge.app/exercises/jazz-swing-independence</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://drumforge.app/exercises/double-bass-pyramid</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
